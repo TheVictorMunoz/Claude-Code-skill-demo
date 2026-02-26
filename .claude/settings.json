@@ -1,0 +1,12 @@
+{
+  // This file configures Claude Code for this project.
+  // We use "claude-haiku-4-5-20251001" because it is:
+  //   - The FASTEST model
+  //   - The CHEAPEST model (~20x less than Opus)
+  //   - More than capable for simple tasks like explaining topics
+  //
+  // Cost tip: always match the model to the task complexity.
+  // Don't use a sports car to go to the supermarket!
+
+  "model": "claude-haiku-4-5-20251001"
+}
