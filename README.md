@@ -1,4 +1,4 @@
-# Claude Code Skill Demo 🎓
+# Claude Code Skill Demo 
 
 A super simple example of a **Claude Code Skill** (slash command).
 Built to be easy to understand — even for kids in school!
@@ -35,7 +35,9 @@ And Claude will explain it in simple words!
 ```bash
 curl -fsSL https://claude.ai/install.sh | bash
 ```
-for macOS / Linux / WSL, or: 
+for macOS / Linux / WSL. 
+
+Or: 
 
 ```bash
 irm https://claude.ai/install.ps1 | iex
@@ -60,11 +62,11 @@ claude
 /explain photosynthesis
 ```
 
-That's it! 🎉
+That's it.
 
 ---
 
-## 💰 Why Is This Cost-Optimized?
+##  Why Is This Cost-Optimized?
 
 Claude has different models. Think of them like cars:
 
