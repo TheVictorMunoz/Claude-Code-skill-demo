@@ -111,7 +111,7 @@ It replaces $ARGUMENTS with "black holes"
                ↓
 Sends the final prompt to Claude Haiku (cheap!)
                ↓
-Claude replies with a simple explanation ✅
+Claude replies with a simple explanation 
 ```
 
 ---
@@ -129,4 +129,4 @@ Claude replies with a simple explanation ✅
 
 - Claude Code docs: https://docs.anthropic.com/claude-code
 - What is a token? A token ≈ 1 word. Every token sent/received costs money.
-- Free tier: Anthropic offers free credits to get started.
+
