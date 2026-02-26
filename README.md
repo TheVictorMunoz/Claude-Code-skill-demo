@@ -33,8 +33,17 @@ And Claude will explain it in simple words!
 
 **Step 1 — Install Claude Code** (only once):
 ```bash
-npm install -g @anthropic-ai/claude-code
+curl -fsSL https://claude.ai/install.sh | bash
 ```
+for macOS / Linux / WSL, or: 
+
+```bash
+irm https://claude.ai/install.ps1 | iex
+```
+for Windows PowerShell.
+___
+Note: if you have issues at this stage, check the "Get started" guide https://code.claude.com/docs
+___
 
 **Step 2 — Open this folder:**
 ```bash
